@@ -39,4 +39,4 @@ Continuous Integration and Delivery are ensured by automating the build, test, a
 # Contributions
 ....
 
-# Additional Resourcea 
+# Additional Resources
