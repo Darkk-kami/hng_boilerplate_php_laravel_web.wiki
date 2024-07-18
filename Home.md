@@ -1,13 +1,12 @@
 # Introduction
 
 # Project Overview
-The Language Learning AI Game is an innovative application designed to help users learn new languages in an engaging and interactive way. The application incorporates AI-driven elements to create a dynamic learning environment that adapts to the user's progress. Key features include:
+The Language Learning AI Game's application structure is made to provide a stable, expandable, and maintainable system. It is made up of the following essential parts: CI/CD pipeline, database, messaging queue, and API backend. Every one of these elements is essential to the application's overall performance and usefulness.
+
 
 ## Application Structure
 
-### Frontend
-
-### Backend
+### Backend API
 The backend services are built with PHP and the Laravel framework, ensuring that the application is both resilient and scalable. The rich capabilities and design of Laravel make it easier to build a high-performance backend.
 * MVC design: Laravel's Model-View-Controller design separates business logic, user interface, and data administration, allowing for code maintainability and scaling.
 * RESTful APIs expose endpoints for front-end interactions, including user authentication, content delivery, and progress monitoring.
