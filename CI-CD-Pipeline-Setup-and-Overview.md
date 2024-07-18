@@ -1,11 +1,6 @@
 # Introduction
 This section of the Wiki focuses on creating a robust CI/CD pipeline for the project with GitHub Actions. The objective is to automate build, testing, and deployment procedures so that code changes may be integrated and deployed consistently and reliably. This manual will walk you through the steps of creating the CI/CD pipeline, integrating testing, managing database connections, and guaranteeing flawless deployment via Nginx.
 
-
-# Project Overview
-This project entails the creation and deployment of a standard Laravel PHP application. The application offers standard web application features such as user authentication, data management, and dynamic content rendering.
-
-
 # Objectives
 * Automate Build, Test, and Deployment Processes: Utilize GitHub Actions to create CI/CD pipelines that handle the build, test, and deployment stages automatically, ensuring that code changes are consistently and reliably integrated and deployed.
 * Integrate Messaging Queues: Implement a messaging queue system to facilitate communication between different services within the application. This will improve the application's scalability and reliability.
