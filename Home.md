@@ -33,3 +33,10 @@ Continuous Integration and Delivery are ensured by automating the build, test, a
 * Automated Testing: Runs unit and integration tests to verify that new code changes do not introduce bugs.
 * Continuous Deployment: Deploys the application to the server automatically after successful builds and tests, ensuring rapid and reliable updates.
 
+## Dependencies
+[PHP](https://www.php.net/)
+
+## Contributions
+....
+
+## Additional Resourcea 
