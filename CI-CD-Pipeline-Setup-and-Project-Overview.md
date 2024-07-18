@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 This section of the Wiki focuses on creating a robust CI/CD pipeline for the project with GitHub Actions. The objective is to automate build, testing, and deployment procedures so that code changes may be integrated and deployed consistently and reliably. This manual will walk you through the steps of creating the CI/CD pipeline, integrating testing, managing database connections, and guaranteeing flawless deployment via Nginx.
 
 
