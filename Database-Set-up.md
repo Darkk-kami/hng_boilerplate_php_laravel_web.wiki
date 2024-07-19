@@ -14,7 +14,6 @@ sudo -i -u postgres
 psql
 ```
 
-Create Databases
 Within the PostgreSQL prompt, create the required databases for the production, staging and development environments
 ```
 CREATE DATABASE langlearnai_be_staging_db;
@@ -38,14 +37,12 @@ Exit the PostgreSQL prompt:
 \q
 ```
 
-Configure PostgreSQL to Listen on External IP
-Modified the Postgres configuration files to allow external connections
+Configure and modified the Postgres configuration files to allow PostgreSQL to Listen on External IP
 ```
 sudo vim /etc/postgresql/13/main/postgresql.conf
 ```
 locate the `listen_addresses = ` line and change to `listen_addresses = "*"`
-
-open the `pg_hba.conf` file
+Open the `pg_hba.conf` file
 ```
 sudo vim /etc/postgresql/13/main/pg_hba.conf
 ```
