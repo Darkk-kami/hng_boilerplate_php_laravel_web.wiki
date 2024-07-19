@@ -15,3 +15,5 @@ This section of the Wiki focuses on creating a robust CI/CD pipeline for the pro
 * Deployment: Deploy the application using the CI/CD pipelines, ensuring high availability and accessibility.
 
 # Workflow Diagram
+![diagram](https://github.com/user-attachments/assets/bfbeb9f7-cf0e-4bd0-bcc2-2d06df21c6f8)
+
