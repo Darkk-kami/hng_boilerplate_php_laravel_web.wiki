@@ -6,8 +6,7 @@ Install PostgreSQL along with its additional features
 ```
 sudo apt install postgresql postgresql-contrib
 ```
-Switch to the PostgreSQL User
-To perform the needed administrative tasks, switch to the PostgreSQL user
+Switch to the PostgreSQL User to perform the needed administrative tasks
 ```
 sudo -i -u postgres
 
