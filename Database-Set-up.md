@@ -41,7 +41,7 @@ Configure and modified the Postgres configuration files to allow PostgreSQL to L
 ```
 sudo vim /etc/postgresql/13/main/postgresql.conf
 ```
-locate the `listen_addresses` line and change to:
+Locate the `listen_addresses` line and change to:
 ```
 listen_addresses = "*"
 ```
