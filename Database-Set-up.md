@@ -2,7 +2,6 @@
 The applicaton requires a PostgreSQL database, and this section covers the installation and setting up PostgreSQL, creating the databases and users, configuring access, and ensuring that the setup is secure and accessible.
 
 # Installation and Configuration
-Install PostgreSQL
 Install PostgreSQL along with its additional features
 ```
 sudo apt install postgresql postgresql-contrib
