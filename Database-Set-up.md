@@ -6,7 +6,7 @@ Install PostgreSQL along with its additional features
 ```
 sudo apt install postgresql postgresql-contrib
 ```
-Switch to the PostgreSQL User to perform the needed administrative tasks
+Switch to the PostgreSQL user to perform the needed administrative tasks
 ```
 sudo -i -u postgres
 
@@ -21,7 +21,7 @@ CREATE DATABASE langlearnai_be_staging_db;
 CREATE DATABASE langlearnai_be_main_db;
 CREATE DATABASE langlearnai_be_dev_db;
 ```
-Create Users and Assign Passwords for each enviroment
+Create Users and assign passwords for each enviroment
 ```
 CREATE USER langlearnai_be_staging_user WITH ENCRYPTED PASSWORD 'staging_password';
 CREATE USER langlearnai_be_main_user WITH ENCRYPTED PASSWORD 'main_password';
