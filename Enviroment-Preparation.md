@@ -79,7 +79,7 @@ Proper directory permissions are set to ensure that the web server can read and 
 sudo chgrp -R www-data /var/www
 sudo chmod -R 775 /var/www
 ```
-## Starting the application
+# Starting the application
 starting the PHP-FPM service and ensures the PHP-FPM starts automatically on server boot
 ```
 sudo systemctl start php8.2-fpm
