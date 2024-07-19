@@ -93,4 +93,4 @@ jobs:
 * Run Laravel tests: This step runs the Laravel test suite using php artisan test, which will execute all the defined tests in the Laravel application to ensure that the code changes do not break any existing functionality.
 
 ## Deployment Process
-* Deploy to server: This step uses the `appleboy/ssh-action@mster` to perform the deployment process. It connects to the server via SSH using the specified credentials stored in GitHub Secrets. Once connected, it navigates to the deployment directory, pulls the latest code from the specified branch, installs dependencies using Composer, and runs database migrations to ensure the latest database schema is applied.
+* **Deploy to server:** This step uses the `appleboy/ssh-action@mster` to perform the deployment process. It connects to the server via SSH using the specified credentials stored in GitHub Secrets. Once connected, it navigates to the deployment directory, pulls the latest code from the specified branch, installs dependencies using Composer, and runs database migrations to ensure the latest database schema is applied.
