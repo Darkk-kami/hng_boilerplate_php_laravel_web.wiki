@@ -48,3 +48,4 @@ Continuous Integration and Delivery are ensured by automating the build, test, a
 * [Deployment Process](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/Process)
 
 # Additional Resources
+[GitHub Actions](https://docs.github.com/en/actions)
