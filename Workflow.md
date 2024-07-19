@@ -78,15 +78,19 @@ jobs:
 
 # Workflow Steps
 ## Build Process
-1. Trigger Events: The workflow triggers on push and pull_request events to the main and develop branches.
+1. Trigger Events: The workflow triggers on push events to the branch
 2. Runs-on: Specifies the type of runner to use, here we use ubuntu-latest.
 3. Steps:
-> > Checkout code: Uses the actions/checkout action to pull the latest code from the repository.
-* Set up PHP: Uses shivammathur/setup-php to set up the PHP environment with the required version and extensions.
-* Install Composer dependencies: Runs composer install to install the necessary dependencies.
-* Copy .env file: Copies the example environment file to the actual .env file.
-* Generate application key: Generates the Laravel application key.
-* Cache configuration: Caches the Laravel configuration for improved performance.
+* Checkout code: Uses the `actions/checkout@v2` action to pull the latest code from the repository.
+* Set up PHP: Uses `shivammathur/setup-php@v2` to set up the PHP environment with the required version and extensions.
+* Install PHP dependencies: Runs `composer install` to install the necessary dependencies for the application.
+* Set environment variables: Creates a `.env` file from `.env.example` and appends the necessary environment variables
+* Ensure SQLite database file exists: Creates the SQLite database file if it doesnt already exist
+* Run Database Migrations: Run php artisan migrate --force to apply database migrations.
+* Clear Configuration Cache: Clear any cached configurations to ensure the application runs with the latest configuration.
 
+## Test Process
+* Run Laravel tests: This step runs the Laravel test suite using php artisan test, which will execute all the defined tests in the Laravel application to ensure that the code changes do not break any existing functionality.
 
-# Deployment
+## Deployment Process
+* Deploy to server: This step uses the `appleboy/ssh-action@mster` to perform the deployment process. It connects to the server via SSH using the specified credentials stored in GitHub Secrets. Once connected, it navigates to the deployment directory, pulls the latest code from the specified branch, installs dependencies using Composer, and runs database migrations to ensure the latest database schema is applied.
