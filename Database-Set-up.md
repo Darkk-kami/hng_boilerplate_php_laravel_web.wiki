@@ -1,6 +1,7 @@
 # Overview
 The applicaton requires a PostgreSQL database, and this section covers the installation and setting up PostgreSQL, creating the databases and users, configuring access, and ensuring that the setup is secure and accessible.
 
+# Installation and Configuration
 Install PostgreSQL
 Install PostgreSQL along with its additional features
 ```
@@ -69,7 +70,7 @@ Allow connections on port through firewall
 sudo ufw allow 5432/tcp
 ```
 
-## Accessing the Database
+# Accessing the Database
 To connect to the PostgreSQL database remotely, use the following command
 ```
 psql -h your_server_ip -U your_database_username -d your_database_name
