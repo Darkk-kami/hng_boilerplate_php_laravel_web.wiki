@@ -1,5 +1,5 @@
 # Overview
-This section covers setting up a Laravel application on an Ubuntu server. These processes were taken to ensure that the application functions properly and securely. The instructions below will walk you through the process, including installing required software, configuring environment files, and preparing for various deployment environments (development, staging, and production).
+This section covers setting up the Laravel application on an Ubuntu server. These processes were taken to ensure that the application functions properly and securely. The instructions below will walk you through the process, including installing required software, configuring environment files, and preparing for various deployment environments (development, staging, and production).
 
 # Configurations
 
@@ -80,7 +80,8 @@ sudo chgrp -R www-data /var/www
 sudo chmod -R 775 /var/www
 ```
 ## Starting the application
+starting the PHP-FPM service and ensures the PHP-FPM starts automatically on server boot
 ```
-sudo chgrp -R www-data /var/www
-sudo chmod -R 775 /var/www
+sudo systemctl start php8.2-fpm
+sudo systemctl enable php8.2-fpm
 ```
