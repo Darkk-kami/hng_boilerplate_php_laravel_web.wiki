@@ -38,4 +38,13 @@ Continuous Integration and Delivery are ensured by automating the build, test, a
 # Contributions
 ....
 
+#Index
+* [Enviroment Preparation](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/Enviroment-Preparation)
+* [Database Setup](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/Database-Set-up)
+* [CI/CD Pipeline Overview](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/CI%E2%80%90CD-Pipeline-Overview)
+* [CI/CD Set up](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/CI%E2%80%90CD-Pipeline-Set-up)
+* [Message Queue Integration](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/Message-Queue-Integration)
+* [Nginx Configuration](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/Nginx-Configurations)
+* [Deployment Process](https://github.com/Darkk-kami/hng_boilerplate_php_laravel_web/wiki/Process)
+
 # Additional Resources
