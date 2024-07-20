@@ -22,6 +22,9 @@ protected-mode no
 * bind 0.0.0.0: This allows Redis to accept connections from any IP address
 * requirepass <user>: Sets a password that ensures only authorized clients can connect to Redis
 * protected-mode no: Disabling protected mode allows connections from any IP without additional security checks(can be useful in a controlled environment)
+
+
+
 Restart the service to apply changes
 ```
 sudo systemctl restart redis
