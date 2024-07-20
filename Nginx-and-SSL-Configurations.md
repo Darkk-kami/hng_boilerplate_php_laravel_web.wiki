@@ -13,6 +13,7 @@ DOMAIN3="<deployment.domain-name>"
 ROOT_PATH="/var/www/langlearnai-be"
 EMAIL="your-email@example.com"  # Replace with your email address
 
+
 # Install Nginx
 sudo apt update
 sudo apt install -y nginx
@@ -106,7 +107,6 @@ sudo certbot --nginx --non-interactive --agree-tos --email $EMAIL -d $DOMAIN3
 
 # Restart Nginx to apply SSL certificates
 sudo systemctl restart nginx
-
 echo "Nginx and SSL setup complete."
 ```
 
