@@ -126,7 +126,7 @@ sudo apt install -y nginx
 nginx -v
 ```
 2. Create an Nginx conf file
-```
+- ```
 sudo bash -c "cat > /etc/nginx/sites-available/langlearnai-be <<EOF
 # Nginx server block configuration
 EOF"
