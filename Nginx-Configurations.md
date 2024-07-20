@@ -131,7 +131,7 @@ sudo bash -c "cat > /etc/nginx/sites-available/langlearnai-be <<EOF
 # Nginx server block configuration
 EOF"
 ```
-Configuration: Creates a configuration file for Nginx that defines server blocks for three domains. Each server block includes:
+Creates a configuration file for Nginx that defines server blocks for three domains. Each server block includes:
 * Server Name: Specifies the domain.
 * Root: Defines the root directory for the Laravel application.
 * Index: Specifies the default files to serve.
