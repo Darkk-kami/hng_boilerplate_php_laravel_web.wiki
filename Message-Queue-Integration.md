@@ -6,7 +6,8 @@ This ensures that tasks are processed asynchronously, improving the application'
 # Integration
 The Laravel application sends jobs to a Redis queue. These jobs require asynchronous processing. 
 Redis temporarily holds these jobs until they are picked up by workers and processed.
-Workers:
+
+
 Worker processes, managed by Supervisor, are always listening to the Redis queue for new jobs.
 When a job is added to the Redis queue, a worker retrieves it and processes it. This could include things such as sending emails, processing photos, or any other background activity.
 Logging: Worker processes report their operations and are monitored to verify they are running properly. If a worker fails, the Supervisor guarantees that it restarts automatically.
