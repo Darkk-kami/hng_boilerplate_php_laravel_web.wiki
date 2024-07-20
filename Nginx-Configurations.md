@@ -161,8 +161,8 @@ echo "Nginx and SSL setup complete."
     Uses Certbot to obtain and install SSL certificates for the specified domains. The --non-interactive flag runs Certbot without prompting for input, and --agree-tos automatically agrees to the terms of service.
 
 5. Restart Nginx
-    Finally, Nginx is restarted to apply changes and a completion message is printed to the terminal if ran successful
     ```
     sudo systemctl restart nginx
     echo "Nginx and SSL setup complete."
     ```
+    Finally, Nginx is restarted to apply changes and a completion message is printed to the terminal if ran successful
