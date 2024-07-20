@@ -3,7 +3,7 @@ This section provides a detailed guide on integrating a messaging queue using Re
 Supervisor allows the management of the worker processes that will handle tasks from the queue.    
 This ensures that tasks are processed asynchronously, improving the application's performance and scalability.
 
-#Integration
+# Integration
 The Laravel application sends jobs to a Redis queue. These jobs require asynchronous processing. 
 Redis temporarily holds these jobs until they are picked up by workers and processed.
 Workers:
