@@ -119,13 +119,13 @@ echo "Nginx and SSL setup complete."
 * EMAIL: Your email address used for SSL certificate registration
 
 ### Set Up
-Update and Install Nginx
+1. Update and Install Nginx
 ```
 sudo apt update
 sudo apt install -y nginx
 nginx -v
 ```
-Create an Nginx conf file
+2. Create an Nginx conf file
 ```
 sudo bash -c "cat > /etc/nginx/sites-available/langlearnai-be <<EOF
 # Nginx server block configuration
@@ -139,7 +139,7 @@ Configuration: Creates a configuration file for Nginx that defines server blocks
 * PHP Handling: Configures PHP-FPM to process PHP files.
 * Security: Denies access to `.ht` files.
 
-Link the Configuration and Test Nginx
+3. Link the Configuration and Test Nginx
 ```
 sudo ln -s /etc/nginx/sites-available/langlearnai-be /etc/nginx/sites-enabled/
 sudo nginx -t
@@ -147,3 +147,22 @@ sudo systemctl restart nginx
 sudo systemctl enable nginx
 ```
 This Creates a symbolic link to enable the site, Tests the Nginx configuration for syntax errors and ensures Nginx starts on system boot.
+
+4. Installing Certbot and SSL
+```
+sudo apt install -y certbot python3-certbot-nginx
+```
+Installs Certbot and its Nginx plugin to automate the SSL certificate installation.
+```
+sudo certbot --nginx --non-interactive --agree-tos --email $EMAIL -d $DOMAIN1
+sudo certbot --nginx --non-interactive --agree-tos --email $EMAIL -d $DOMAIN2
+sudo certbot --nginx --non-interactive --agree-tos --email $EMAIL -d $DOMAIN3
+```
+Uses Certbot to obtain and install SSL certificates for the specified domains. The --non-interactive flag runs Certbot without prompting for input, and --agree-tos automatically agrees to the terms of service.
+
+5. Restart Nginx
+Finally, Nginx is restarted to apply changes and a completion message is printed to the terminal if ran successful
+```
+sudo systemctl restart nginx
+echo "Nginx and SSL setup complete."
+```
