@@ -120,11 +120,11 @@ echo "Nginx and SSL setup complete."
 
 ### Set Up
 1. Update and Install Nginx
-  ```
-  sudo apt update
-  sudo apt install -y nginx
-  nginx -v
-  ```
+    ```
+    sudo apt update
+    sudo apt install -y nginx
+    nginx -v
+    ```
 2. Create an Nginx conf file
 ```
 sudo bash -c "cat > /etc/nginx/sites-available/langlearnai-be <<EOF
