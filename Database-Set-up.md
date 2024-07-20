@@ -26,11 +26,16 @@ CREATE USER langlearnai_be_staging_user WITH ENCRYPTED PASSWORD 'staging_passwor
 CREATE USER langlearnai_be_main_user WITH ENCRYPTED PASSWORD 'main_password';
 CREATE USER langlearnai_be_dev_user WITH ENCRYPTED PASSWORD 'dev_password';
 ```
-Grant Privileges to Users
+Grant the necessary Privileges to Users
 ```
 GRANT ALL PRIVILEGES ON DATABASE langlearnai_be_staging_db TO langlearnai_be_staging_user;
 GRANT ALL PRIVILEGES ON DATABASE langlearnai_be_main_db TO langlearnai_be_main_user;
 GRANT ALL PRIVILEGES ON DATABASE langlearnai_be_dev_db TO langlearnai_be_dev_user;
+```
+```
+GRANT ALL PRIVILEGES ON SCHEMA public TO langlearnai_be_staging_user;
+GRANT ALL PRIVILEGES ON SCHEMA public TO langlearnai_be_main_user;
+GRANT ALL PRIVILEGES ON SCHEMA public TO langlearnai_be_dev_user;
 ```
 Exit the PostgreSQL prompt:
 ```
