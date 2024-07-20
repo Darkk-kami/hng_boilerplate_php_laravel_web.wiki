@@ -64,9 +64,10 @@ host    langlearnai_be_main_db  langlearnai_be_main_user  <server-ip-address>/32
 host    langlearnai_be_staging_db  langlearnai_be_staging_user  <server-ip-address>/32    md5
 ```
 
-Restart the PostgreSQL service to apply the changes
+Restart to apply changes and enable the PostgreSQL service to start on system boot 
 ```
 sudo systemctl restart postgresql
+sudo systemctl enable postgresql 
 ```
 Allow connections on port through firewall
 ```
