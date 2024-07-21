@@ -14,7 +14,7 @@ When a job is added to the Redis queue, a worker retrieves it and processes it. 
 
 **Logging and Monitoring:** Worker processes report their operations and are monitored to verify they are running properly. If a worker fails, the Supervisor guarantees that it restarts automatically.
 Supervisor manages worker processes and edefines how workers operate, guaranteeing that they execute orders to process the Laravel queue.
-
+![Blank diagramw](https://github.com/user-attachments/assets/c8f2bb60-4a9f-42d8-81bb-3d184ebc1ccb)
 
 # Configuration
 ## Setting up Redis
